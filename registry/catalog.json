@@ -5021,6 +5021,131 @@
       }
     },
     {
+      "id": "fl-edition-129f3be3b946f37d3fa770a54813e044c5c15a2d684115b203c5cabbee855409",
+      "work_id": "fl-work-14f373d9-8abe-42b8-8180-25e8299cf3f9",
+      "label": "Principia philosophiae — descartes-principles-at-viii-1",
+      "language": "lat",
+      "license": "Published 1905; public domain in the US. The Internet Archive item records no access restriction. Image scan with OCR text layer (long s often read as f). Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://archive.org/download/oeuvresdedesca08desc/oeuvresdedesca08desc.pdf",
+      "format": "pdf",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/descartes-principles-at-viii-1.json",
+        "source_id": "14f373d9-8abe-42b8-8180-25e8299cf3f9",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "lat",
+          "license": "Published 1905; public domain in the US. The Internet Archive item records no access restriction. Image scan with OCR text layer (long s often read as f). Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:47Z",
+          "sha256": "sha256:f626a3f9f6ab9b2d58c0209122d872f8e198032dbbab22a0a83299729e50af0c",
+          "source_id": "14f373d9-8abe-42b8-8180-25e8299cf3f9",
+          "source_url": "https://archive.org/download/oeuvresdedesca08desc/oeuvresdedesca08desc.pdf"
+        },
+        "passages": [
+          {
+            "id": "d5a8a72a-de6a-4e83-b077-4e8d006c8f96",
+            "label": "Principles I §§51–54 in the Adam–Tannery scan",
+            "locator": "Principia I §§51–54, AT VIII-1 24–25",
+            "claim_locator_prefixes": [
+              "Principia I §§52–53, AT VIII-1 25"
+            ],
+            "selectors": {
+              "pdf_pages": {
+                "first": 50,
+                "last": 51
+              },
+              "text_sha256": "sha256:0a4c4e02bd840cb2569f0974b27c68b11839b42c5482ec92237eb9918bb6e83d"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-12bbbbac941e006fc777a1241d7fe5ed96793e4d12ffbe83582a757738c4306e",
+      "work_id": "fl-work-8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+      "label": "Meditationes de prima philosophia — descartes-at-vii",
+      "language": "lat",
+      "license": "Published 1904; public domain in the US. The Internet Archive item records no access restriction. Image scan with OCR text layer (long s often read as f). Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://archive.org/download/oeuvresdedescar07desc/oeuvresdedescar07desc.pdf",
+      "format": "pdf",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/descartes-at-vii.json",
+        "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "lat",
+          "license": "Published 1904; public domain in the US. The Internet Archive item records no access restriction. Image scan with OCR text layer (long s often read as f). Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:45Z",
+          "sha256": "sha256:3b56324cff1ef95cb2b9ea6b45bf78d7683efb831dfd8d579e64176260ebf400",
+          "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+          "source_url": "https://archive.org/download/oeuvresdedescar07desc/oeuvresdedescar07desc.pdf"
+        },
+        "passages": [
+          {
+            "id": "14fd4266-f52d-4d9e-a27a-7089afbd6379",
+            "label": "Meditation II in the Adam–Tannery scan",
+            "locator": "Meditatio II, AT VII 28–29 (1904 scan)",
+            "claim_locator_prefixes": [
+              "Meditatio II, AT VII 28–29 (1904 scan)"
+            ],
+            "selectors": {
+              "pdf_pages": {
+                "first": 58,
+                "last": 59
+              },
+              "text_sha256": "sha256:4813dbfd33d1683798e374930e0bbd89c2f4aeb3b0cdeceead0df54ee41ab1ef"
+            }
+          },
+          {
+            "id": "6cc90a01-e5d9-4a39-b8ae-3358efab9a0b",
+            "label": "Second Replies in the Adam–Tannery scan",
+            "locator": "Second Replies, geometrical exposition, AT VII 160–166",
+            "claim_locator_prefixes": [
+              "Second Replies, AT VII 165–166, axioms IV–V"
+            ],
+            "selectors": {
+              "pdf_pages": {
+                "first": 190,
+                "last": 196
+              },
+              "text_sha256": "sha256:5bf8372cde65758d8e84a7a201facab5860aa645e868eac0b5d19d36ef863230"
+            }
+          },
+          {
+            "id": "870fbe1a-23fd-402f-b7de-1bce0a7efa98",
+            "label": "Second Replies, Proposition II in the Adam–Tannery scan",
+            "locator": "Second Replies, AT VII 167, Proposition II, demonstration",
+            "claim_locator_prefixes": [
+              "Second Replies, AT VII 167, Proposition II, demonstration"
+            ],
+            "selectors": {
+              "pdf_pages": {
+                "first": 197,
+                "last": 197
+              },
+              "text_sha256": "sha256:8848d6f4d7cc39de9885c9c31f2fb3b1bb9c373c42782070e11e48afe2550b7d"
+            }
+          },
+          {
+            "id": "fafbd4c5-47af-4ab4-96da-96993df52d8b",
+            "label": "Meditation III in the Adam–Tannery scan",
+            "locator": "Meditatio III, AT VII 40–47 (1904 scan)",
+            "claim_locator_prefixes": [
+              "Meditatio III, AT VII 40–47 (1904 scan)"
+            ],
+            "selectors": {
+              "pdf_pages": {
+                "first": 70,
+                "last": 77
+              },
+              "text_sha256": "sha256:e500b9d896c8851f2bd9c33f86969ba92a9acbba2b7d998c51420a2a758daf05"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "fl-edition-13e17c3baf67373acb3f323d34df442e2869bc14f95d5b88fb45c7ae8e8ebed4",
       "work_id": "fl-work-8d7acf88-524d-59e4-ae1a-285d9d1a931b",
       "label": "Précis of Truth and Ontology (Philosophy and Phenomenological Research 83, 2011, pp. 184–186), author manuscript — merricks-truth-ontology-precis",
@@ -5618,6 +5743,46 @@
                 "last": 58
               },
               "text_sha256": "sha256:c49006795cec59425a1fb9894563acb6cff91eb8068ce85e07b7698c6ae10359"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-1abac09cb4227c90c7ff5f35ab22b3010c66f727ba45075122a853cb73d0ebd2",
+      "work_id": "fl-work-8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+      "label": "Meditationes de prima philosophia — descartes-meditatio-iii-wikisource",
+      "language": "lat",
+      "license": "Latin text public domain; Wikisource page text under CC BY-SA 4.0. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://la.wikisource.org/w/index.php?title=Meditationes_de_prima_philosophia_(Adam_et_Tannery)/Meditatio_III&oldid=87717",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/descartes-meditatio-iii-wikisource.json",
+        "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "lat",
+          "license": "Latin text public domain; Wikisource page text under CC BY-SA 4.0. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:50Z",
+          "sha256": "sha256:33ed96692e1cf480d5228fa4b56145149df60873d031f0b58bde578ba8a423d5",
+          "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+          "source_url": "https://la.wikisource.org/w/index.php?title=Meditationes_de_prima_philosophia_(Adam_et_Tannery)/Meditatio_III&oldid=87717"
+        },
+        "passages": [
+          {
+            "id": "2cc58a4e-ff9b-4be1-97f3-1cf8b71a220c",
+            "label": "Meditation III in the Latin Wikisource transcription",
+            "locator": "Meditatio III, AT VII 34–52 (Wikisource oldid 87717)",
+            "claim_locator_prefixes": [
+              "Meditatio III, AT VII 40–42, §§13–16",
+              "Meditatio III, AT VII 45–47, §§22–27"
+            ],
+            "selectors": {
+              "html_selector": {
+                "element_id": "mw-content-text"
+              },
+              "text_sha256": "sha256:1d2fdd0bdb5ec5b710c6c233ac09aef69b9fd621ecac1a3cfde5741246af626e"
             }
           }
         ]
@@ -7062,6 +7227,50 @@
       }
     },
     {
+      "id": "fl-edition-383d13982175f5a967d335a72a1a8670d287a486309833a31df9397079f10b8f",
+      "work_id": "fl-work-92f270ed-d812-4f0e-bb9d-e8c9af009833",
+      "label": "Expositio libri Boetii De ebdomadibus — aquinas-in-de-hebdomadibus-corpus-thomisticum",
+      "language": "lat",
+      "license": "Underlying print text Marietti (Turin, 1954); rights in it not established. Electronic edition © 2019 Fundación Tomás de Aquino (Corpus Thomisticum, ed. Enrique Alarcón), all rights reserved for this electronic edition. Local research copy; no redistribution permission asserted. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://www.corpusthomisticum.org/cbh.html",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/aquinas-in-de-hebdomadibus-corpus-thomisticum.json",
+        "source_id": "92f270ed-d812-4f0e-bb9d-e8c9af009833",
+        "snapshot": {
+          "encoding": "iso-8859-1",
+          "kind": "web_snapshot",
+          "language": "lat",
+          "license": "Underlying print text Marietti (Turin, 1954); rights in it not established. Electronic edition © 2019 Fundación Tomás de Aquino (Corpus Thomisticum, ed. Enrique Alarcón), all rights reserved for this electronic edition. Local research copy; no redistribution permission asserted. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:51Z",
+          "sha256": "sha256:5d06363e9ec887ca18ae29135d0c21b1853c9152bb0f48899d9a45915e4c7b2d",
+          "source_id": "92f270ed-d812-4f0e-bb9d-e8c9af009833",
+          "source_url": "https://www.corpusthomisticum.org/cbh.html"
+        },
+        "passages": [
+          {
+            "id": "3b74c897-e6b4-4a34-8f56-6d6c8577c081",
+            "label": "In De ebdomadibus lectio 2 in the Turin edition",
+            "locator": "Lectio 2 (Turin 1954, Corpus Thomisticum 84829–84830)",
+            "claim_locator_prefixes": [
+              "Lectio 2, discussion of participare"
+            ],
+            "selectors": {
+              "html_selector": {
+                "from": {
+                  "anchor": "84829"
+                },
+                "to": {
+                  "anchor": "84830"
+                }
+              },
+              "text_sha256": "sha256:6c40b910c8cc9da1ff9d397a4a5f1cf778bf50da36bb3216cea28834b4dfe953"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "fl-edition-38fde7952fd503bdd4e89eb73a49c7704385f70859d8d88a1d267e26c38ea3e6",
       "work_id": "fl-work-c77377cf-501b-56c6-be40-b518e9aad101",
       "label": "http://scta.info/resource/TAca84-d1e72/cod-cnLxE4",
@@ -7281,6 +7490,55 @@
                 "element_id": "text-pane"
               },
               "text_sha256": "sha256:5abe388abb6395b252934951a2b809dac4f03eb65c62c44b903298ced9e41da3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-3fb750808fb63bbafd395706c39ff4db760fd78591baec231029f12d7fac0231",
+      "work_id": "fl-work-8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+      "label": "The Philosophical Works of Descartes, vol. I",
+      "language": "eng",
+      "license": "Translation published 1911; public domain in the US. Wikisource page text under CC BY-SA 4.0. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://en.wikisource.org/w/index.php?title=The_Philosophical_Works_of_Decartes/Volume_1/Meditations_on_First_Philosophy/Meditation_2&oldid=15762296",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/descartes-meditation-ii-haldane-ross.json",
+        "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "eng",
+          "license": "Translation published 1911; public domain in the US. Wikisource page text under CC BY-SA 4.0. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:50Z",
+          "sha256": "sha256:9b2e86679e846e9321f2332d14dd58c1372c95f858b8fa1ae0c704946d442035",
+          "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+          "source_url": "https://en.wikisource.org/w/index.php?title=The_Philosophical_Works_of_Decartes/Volume_1/Meditations_on_First_Philosophy/Meditation_2&oldid=15762296",
+          "translation": {
+            "edition": "The Philosophical Works of Descartes, vol. I",
+            "translator": "Elizabeth S. Haldane and G. R. T. Ross",
+            "year": 1911
+          }
+        },
+        "passages": [
+          {
+            "id": "3c8edd5b-0220-4245-9b00-5700c486005a",
+            "label": "Meditation II in the Haldane–Ross translation",
+            "locator": "Meditation II, Haldane–Ross I 152–153 (Wikisource oldid 15762296)",
+            "claim_locator_prefixes": [
+              "Meditation II, Haldane–Ross I 152–153 (Wikisource oldid 15762296)"
+            ],
+            "selectors": {
+              "html_selector": {
+                "from": {
+                  "anchor": "152"
+                },
+                "to": {
+                  "anchor": "154"
+                }
+              },
+              "text_sha256": "sha256:490ad7297dc0949f82351face50483ffe3b68cb1145d1266919adb4454224655"
             }
           }
         ]
@@ -8124,6 +8382,45 @@
       }
     },
     {
+      "id": "fl-edition-4a53156dad07f991744186bdba1d23f6ef62bbf6100a8ece3cc885d6a5a4bccb",
+      "work_id": "fl-work-7a774ce9-3220-5aa4-9538-9840f5abf9d8",
+      "label": "Tractatus Logico-Philosophicus — wittgenstein-tractatus",
+      "language": "deu",
+      "license": "Public domain: the German text (Wittgenstein died 1951) is out of copyright in the EU and wherever the term is 70 years after the author's death or less, and the 1922 edition with the Ogden translation is in the public domain in the United States; distributed by Project Gutenberg under the Project Gutenberg License (checked 2026-11-05). Only hashes, locators and a short incipit are committed. Two fetches on 2026-11-05 gave identical bytes. Wayback capture 20261001142825 pinned (byte-identical; formal-logos issue #2013, 2026-11-26). Only metadata and short incipits are committed.",
+      "source_url": "https://www.gutenberg.org/files/5740/5740-t/5740-t.tex",
+      "format": "text",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/wittgenstein-tractatus.json",
+        "source_id": "7a774ce9-3220-5aa4-9538-9840f5abf9d8",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "deu",
+          "license": "Public domain: the German text (Wittgenstein died 1951) is out of copyright in the EU and wherever the term is 70 years after the author's death or less, and the 1922 edition with the Ogden translation is in the public domain in the United States; distributed by Project Gutenberg under the Project Gutenberg License (checked 2026-11-05). Only hashes, locators and a short incipit are committed. Two fetches on 2026-11-05 gave identical bytes. Wayback capture 20261001142825 pinned (byte-identical; formal-logos issue #2013, 2026-11-26). Only metadata and short incipits are committed.",
+          "retrieved_at": "2026-11-05T15:46:38Z",
+          "sha256": "sha256:52158eed80f03552c257e22dca26e1684588814554481242be94063ce9c6061f",
+          "source_id": "7a774ce9-3220-5aa4-9538-9840f5abf9d8",
+          "source_url": "https://www.gutenberg.org/files/5740/5740-t/5740-t.tex",
+          "wayback_sha256": "sha256:52158eed80f03552c257e22dca26e1684588814554481242be94063ce9c6061f",
+          "wayback_url": "https://web.archive.org/web/20261001142825id_/https://www.gutenberg.org/files/5740/5740-t/5740-t.tex"
+        },
+        "passages": [
+          {
+            "id": "8dc0d0f1-be3b-5ce5-afe2-2250b5c63fd3",
+            "label": "Ludwig Wittgenstein, Logisch-philosophische Abhandlung / Tractatus Logico-Philosophicus, Preface…",
+            "locator": "Preface and propositions 1-7 (whole LaTeX source, German and English)",
+            "claim_locator_prefixes": [
+              "TLP "
+            ],
+            "selectors": {
+              "raw_text": true,
+              "text_sha256": "sha256:eeec3cf77123a45f43e661f64dceb18ec326b228edd5c04bacf33b04e4c20cea"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "fl-edition-4a8af93f2860ae3f9e9ad511645cc0c03fee4267686c2a466af287a86159b284",
       "work_id": "fl-work-2bc55f4c-f7bf-58d5-8092-786c46e2a144",
       "label": "Necessary Being interactive survey (Necessary Concreta Quiz) — necessarybeing-a1-totality",
@@ -8515,6 +8812,75 @@
                 "heading": "Article 6. Whether all things are immediately governed by God?"
               },
               "text_sha256": "sha256:ee1308a61be397f6759b967ddd3b52c104df2288620f70fcf83e2c26139cf3e2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-584372de119638495d65476c3989a59ce628f927164fb2176865539d15799a06",
+      "work_id": "fl-work-4fb153f8-fccc-4b86-a83f-8e5e78602834",
+      "label": "Activity and Regulation of Various Forms of CwlJ, SleB, and YpeB Proteins in Degrading Cortex Peptidoglycan of Spores of Bacillus Species In Vitro and during Spore Germination, Journal of Bacteriology195(11),2013,2530–2540 — 4fb153f8-fccc-4b86-a83f-8e5e78602834",
+      "language": "eng",
+      "license": "Copyright2013 American Society for Microbiology; consulted PMC full-text witness. No redistribution permission asserted. Repeated fetches have varying page byte hashes but identical RESULTS extraction hashes; exact consulted bytes cached by hash. Wayback capture 20250327163937 pinned (matching selected text for all three passages; formal-logos issue #2013, 2026-11-26). Only metadata and short incipits are committed.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3676066/",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/4fb153f8-fccc-4b86-a83f-8e5e78602834.json",
+        "source_id": "4fb153f8-fccc-4b86-a83f-8e5e78602834",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "eng",
+          "license": "Copyright2013 American Society for Microbiology; consulted PMC full-text witness. No redistribution permission asserted. Repeated fetches have varying page byte hashes but identical RESULTS extraction hashes; exact consulted bytes cached by hash. Wayback capture 20250327163937 pinned (matching selected text for all three passages; formal-logos issue #2013, 2026-11-26). Only metadata and short incipits are committed.",
+          "retrieved_at": "2026-11-11T14:06:12Z",
+          "sha256": "sha256:72db77bdacd6501d9ec1bac1df614a4d84386c15e22ec062a056ade7f3c110b5",
+          "source_id": "4fb153f8-fccc-4b86-a83f-8e5e78602834",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3676066/",
+          "wayback_sha256": "sha256:38180033e9fb476d893aa822f7c308b28dbebaf938ed6bdedb90286b7fab850c",
+          "wayback_url": "https://web.archive.org/web/20250327163937id_/https://pmc.ncbi.nlm.nih.gov/articles/PMC3676066/"
+        },
+        "passages": [
+          {
+            "id": "2730170a-efb9-4e2c-bc58-e87bd9dd0cde",
+            "label": "Li et al.2013 RESULTS",
+            "locator": "RESULTS (J Bacteriol195:2530–2540; doi10.1128/JB.00259-13)",
+            "claim_locator_prefixes": [
+              "RESULTS"
+            ],
+            "selectors": {
+              "html_selector": {
+                "heading": "RESULTS"
+              },
+              "text_sha256": "sha256:4259643958dcf10712e208473252da3144844f0813b18577391103346172f8ee"
+            }
+          },
+          {
+            "id": "3f9353eb-c2bf-41ce-a5e2-3ea87a70e2d6",
+            "label": "Li et al.2013 DISCUSSION",
+            "locator": "DISCUSSION (J Bacteriol195:2530–2540; doi10.1128/JB.00259-13)",
+            "claim_locator_prefixes": [
+              "DISCUSSION"
+            ],
+            "selectors": {
+              "html_selector": {
+                "heading": "DISCUSSION"
+              },
+              "text_sha256": "sha256:c279970db833817647f0d21dd68d15436ccb21e677d284c642c7c4ff4e168ddf"
+            }
+          },
+          {
+            "id": "74330640-b7b1-4da6-bbf0-e2fb5f49dbc4",
+            "label": "Li et al.2013 MATERIALS AND METHODS",
+            "locator": "MATERIALS AND METHODS (J Bacteriol195:2530–2540; doi10.1128/JB.00259-13)",
+            "claim_locator_prefixes": [
+              "MATERIALS AND METHODS"
+            ],
+            "selectors": {
+              "html_selector": {
+                "heading": "MATERIALS AND METHODS"
+              },
+              "text_sha256": "sha256:e8a4e5034628623638fe071e0655909973bb4ef36a73ae4c61a72164bc11ef00"
             }
           }
         ]
@@ -9286,47 +9652,6 @@
       }
     },
     {
-      "id": "fl-edition-659a49af2f76a06854e21519eeac766ca797daab5f0791d8861b7c572a317f12",
-      "work_id": "fl-work-7a774ce9-3220-5aa4-9538-9840f5abf9d8",
-      "label": "Tractatus Logico-Philosophicus — wittgenstein-tractatus-ogden-6-5",
-      "language": "eng",
-      "license": "Public domain in the US (1922 publication); Project Gutenberg License for the ebook. No Wayback fallback is pinned yet; the snapshot is fragile to live-page drift. Only hashes, locators and a short incipit are committed.",
-      "source_url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
-      "format": "pdf",
-      "formal_logos": {
-        "manifest_path": "corpus/passages/wittgenstein-tractatus-ogden-6-5.json",
-        "source_id": "d47c5b55-a72f-5893-8ad0-a97c9be4e717",
-        "snapshot": {
-          "encoding": "utf-8",
-          "kind": "web_snapshot",
-          "language": "eng",
-          "license": "Public domain in the US (1922 publication); Project Gutenberg License for the ebook. No Wayback fallback is pinned yet; the snapshot is fragile to live-page drift. Only hashes, locators and a short incipit are committed.",
-          "retrieved_at": "2026-11-05T15:19:32Z",
-          "sha256": "sha256:c3d23024a96a24943bd4c87bdd85e543958cdb4d464a9ba51c40e41e18811951",
-          "source_id": "d47c5b55-a72f-5893-8ad0-a97c9be4e717",
-          "source_url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf"
-        },
-        "passages": [
-          {
-            "id": "ef98b342-3dc7-54e1-a84a-241037eb838e",
-            "label": "Ludwig Wittgenstein, Tractatus Logico-Philosophicus, 6.521-7",
-            "locator": "6.521-7 (Ogden translation, printed p. 90)",
-            "claim_locator_prefixes": [
-              "6.53",
-              "6.54"
-            ],
-            "selectors": {
-              "pdf_pages": {
-                "first": 92,
-                "last": 92
-              },
-              "text_sha256": "sha256:a6d9ae83d32c8e466d5a91fae33aed8bfe92744d0cfa006e89a7ecfdf5f56769"
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "fl-edition-663fb9022fd4f4350db6b76ea588985ef0e28eef866c321945c51d90cfb821c1",
       "work_id": "fl-work-2bc55f4c-f7bf-58d5-8092-786c46e2a144",
       "label": "Necessary Being interactive survey (Necessary Concreta Quiz) — necessarybeing-a10p3c",
@@ -9533,6 +9858,47 @@
                 }
               },
               "text_sha256": "sha256:3c23a7d8d410d2978f9008997b44a716be10245d35610b12b02442ccda255b02"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-69b2d69979568b4dd5440b0324b3784b1b6949378bb55d57dddbba7782adecc8",
+      "work_id": "fl-work-d148e888-733b-5c82-8557-f453930be43d",
+      "label": "Infinitism in Epistemology, Internet Encyclopedia of Philosophy — klein-turri-infinitism",
+      "language": "eng",
+      "license": "Copyright Peter D. Klein, John Turri and Internet Encyclopedia of Philosophy. Public author-coauthored scholarly exposition; only hashes, short incipit, locators and analytical paraphrases committed, no full-text redistribution. Byte hash re-pinned 2026-11-05 from sha256:d32fb3a1b27855432249179fdf86c1ba272f3ce9528b737ab826b5b7cf8c65bf after the live page drifted (main CI run 42002902785); the extracted text still matches the unchanged text_sha256, so only sha256 changed. Wayback capture 20261016021922 pinned (matching selected text; formal-logos issue #2013, 2026-11-26). Only metadata and short incipits are committed.",
+      "source_url": "https://iep.utm.edu/inf-epis/",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/klein-turri-infinitism.json",
+        "source_id": "d148e888-733b-5c82-8557-f453930be43d",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "eng",
+          "license": "Copyright Peter D. Klein, John Turri and Internet Encyclopedia of Philosophy. Public author-coauthored scholarly exposition; only hashes, short incipit, locators and analytical paraphrases committed, no full-text redistribution. Byte hash re-pinned 2026-11-05 from sha256:d32fb3a1b27855432249179fdf86c1ba272f3ce9528b737ab826b5b7cf8c65bf after the live page drifted (main CI run 42002902785); the extracted text still matches the unchanged text_sha256, so only sha256 changed. Wayback capture 20261016021922 pinned (matching selected text; formal-logos issue #2013, 2026-11-26). Only metadata and short incipits are committed.",
+          "retrieved_at": "2026-10-28T20:18:44Z",
+          "sha256": "sha256:9c78547cf7b03474b8d7a2e0d19e3dcd8afbbca01c89da299689d427b7676c4d",
+          "source_id": "d148e888-733b-5c82-8557-f453930be43d",
+          "source_url": "https://iep.utm.edu/inf-epis/",
+          "wayback_sha256": "sha256:e8908546a6933859b5fc2e46db06887978393ae76d1761ea63888a7cadc17978",
+          "wayback_url": "https://web.archive.org/web/20261016021922id_/https://iep.utm.edu/inf-epis/"
+        },
+        "passages": [
+          {
+            "id": "39a1f43a-0bfd-5ea0-b517-87c29e4331b8",
+            "label": "Peter D. Klein and John Turri, Infinitism in Epistemology, Infinitism in Epistemology, sections…",
+            "locator": "Infinitism in Epistemology, sections 1–4 and references",
+            "claim_locator_prefixes": [
+              "§"
+            ],
+            "selectors": {
+              "html_selector": {
+                "heading": "Infinitism in Epistemology"
+              },
+              "text_sha256": "sha256:e8507aa40db86b12815f8038227f2a20297ec266748d8753352380a6a90bb79d"
             }
           }
         ]
@@ -10382,6 +10748,51 @@
       }
     },
     {
+      "id": "fl-edition-792f8a4988edb48ad2e79fb6a764d6db740e5a13cf8873c96efb1040bde7b207",
+      "work_id": "fl-work-8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+      "label": "The Philosophical Works of Descartes, vol. II",
+      "language": "eng",
+      "license": "Translation published 1912; public domain in the US. The Internet Archive item records no access restriction. Image scan with OCR text layer. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://archive.org/download/philosophicalwor015731mbp/philosophicalwor015731mbp.pdf",
+      "format": "pdf",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/descartes-second-replies-haldane-ross.json",
+        "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "eng",
+          "license": "Translation published 1912; public domain in the US. The Internet Archive item records no access restriction. Image scan with OCR text layer. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:48Z",
+          "sha256": "sha256:958da411432a4f84e035ad7b0fb698f95bc8a316077705343e62b8823f52ff43",
+          "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+          "source_url": "https://archive.org/download/philosophicalwor015731mbp/philosophicalwor015731mbp.pdf",
+          "translation": {
+            "edition": "The Philosophical Works of Descartes, vol. II",
+            "translator": "Elizabeth S. Haldane and G. R. T. Ross",
+            "year": 1912
+          }
+        },
+        "passages": [
+          {
+            "id": "546afe16-ea50-4199-9151-0d034429747b",
+            "label": "Second Replies in the Haldane–Ross scan",
+            "locator": "Second Replies, geometrical exposition, Haldane–Ross II 52–59",
+            "claim_locator_prefixes": [
+              "Second Replies, geometrical exposition, Haldane–Ross II 52–59"
+            ],
+            "selectors": {
+              "pdf_pages": {
+                "first": 58,
+                "last": 65
+              },
+              "text_sha256": "sha256:0295cdebc01e8cafd2d51b69723cb0f398f06a849f0b18ce6e747efa07d03331"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "fl-edition-797e06d794f2588efa2afeb480be7bf834d1ec8d6dc06ddc00fe696378ef030e",
       "work_id": "fl-work-b4e245d7-181c-54c8-af6c-277e5ebe7af3",
       "label": "Wave function of the Universe (1983) — hartle-hawking-wavefunction",
@@ -10633,43 +11044,6 @@
                 }
               },
               "text_sha256": "sha256:408c289f5b679a2a1e9ed636c8df5b2e7800ca3ee8aefe0a4b8fb034d99a6535"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "fl-edition-7c573cf0e9f47cfe626e0c77e6725ee751e4324e40b3d05bf8b09e6d85fa850f",
-      "work_id": "fl-work-7a774ce9-3220-5aa4-9538-9840f5abf9d8",
-      "label": "Tractatus Logico-Philosophicus — wittgenstein-tractatus",
-      "language": "deu",
-      "license": "Public domain: the German text (Wittgenstein died 1951) is out of copyright in the EU and wherever the term is 70 years after the author's death or less, and the 1922 edition with the Ogden translation is in the public domain in the United States; distributed by Project Gutenberg under the Project Gutenberg License (checked 2026-11-05). Only hashes, locators and a short incipit are committed. Two fetches on 2026-11-05 gave identical bytes. No Wayback fallback: web.archive.org refused connections from the pinning environment.",
-      "source_url": "https://www.gutenberg.org/files/5740/5740-t/5740-t.tex",
-      "format": "text",
-      "formal_logos": {
-        "manifest_path": "corpus/passages/wittgenstein-tractatus.json",
-        "source_id": "7a774ce9-3220-5aa4-9538-9840f5abf9d8",
-        "snapshot": {
-          "encoding": "utf-8",
-          "kind": "web_snapshot",
-          "language": "deu",
-          "license": "Public domain: the German text (Wittgenstein died 1951) is out of copyright in the EU and wherever the term is 70 years after the author's death or less, and the 1922 edition with the Ogden translation is in the public domain in the United States; distributed by Project Gutenberg under the Project Gutenberg License (checked 2026-11-05). Only hashes, locators and a short incipit are committed. Two fetches on 2026-11-05 gave identical bytes. No Wayback fallback: web.archive.org refused connections from the pinning environment.",
-          "retrieved_at": "2026-11-05T15:46:38Z",
-          "sha256": "sha256:52158eed80f03552c257e22dca26e1684588814554481242be94063ce9c6061f",
-          "source_id": "7a774ce9-3220-5aa4-9538-9840f5abf9d8",
-          "source_url": "https://www.gutenberg.org/files/5740/5740-t/5740-t.tex"
-        },
-        "passages": [
-          {
-            "id": "8dc0d0f1-be3b-5ce5-afe2-2250b5c63fd3",
-            "label": "Ludwig Wittgenstein, Logisch-philosophische Abhandlung / Tractatus Logico-Philosophicus, Preface…",
-            "locator": "Preface and propositions 1-7 (whole LaTeX source, German and English)",
-            "claim_locator_prefixes": [
-              "TLP "
-            ],
-            "selectors": {
-              "raw_text": true,
-              "text_sha256": "sha256:eeec3cf77123a45f43e661f64dceb18ec326b228edd5c04bacf33b04e4c20cea"
             }
           }
         ]
@@ -11536,6 +11910,55 @@
                 }
               },
               "text_sha256": "sha256:4004f1b3c206f31fad787caaf1d7252553cd6268453eb290b1ac8e8ee36135df"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-89b310e619b20b08bf909be3acbb5f5a3bab420ed802d2f576fb3fe95019ca85",
+      "work_id": "fl-work-14f373d9-8abe-42b8-8180-25e8299cf3f9",
+      "label": "Selections from the Principles of Philosophy, Project Gutenberg eBook #4391 (2003 release, updated 2024)",
+      "language": "eng",
+      "license": "Veitch translation public domain in the US; Project Gutenberg License for the ebook. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt.",
+      "source_url": "https://web.archive.org/web/20260908085833id_/https://www.gutenberg.org/cache/epub/4391/pg4391-images.html",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/descartes-principles-veitch.json",
+        "source_id": "14f373d9-8abe-42b8-8180-25e8299cf3f9",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "eng",
+          "license": "Veitch translation public domain in the US; Project Gutenberg License for the ebook. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt.",
+          "retrieved_at": "2026-11-26T15:31:51Z",
+          "sha256": "sha256:514f45d51c7735efdac06b355d1f762581877d216e432737a1dd402ca23316c5",
+          "source_id": "14f373d9-8abe-42b8-8180-25e8299cf3f9",
+          "source_url": "https://web.archive.org/web/20260908085833id_/https://www.gutenberg.org/cache/epub/4391/pg4391-images.html",
+          "translation": {
+            "edition": "Selections from the Principles of Philosophy, Project Gutenberg eBook #4391 (2003 release, updated 2024)",
+            "translator": "John Veitch",
+            "year": 2003
+          }
+        },
+        "passages": [
+          {
+            "id": "0a009d1a-cbb7-4ee0-a0c7-07dd3742b41b",
+            "label": "Principles I §§52–53 in the Veitch translation",
+            "locator": "Principles I §§52–53 (Veitch, Gutenberg 4391)",
+            "claim_locator_prefixes": [
+              "Principles I §§52–53 (Veitch, Gutenberg 4391)"
+            ],
+            "selectors": {
+              "html_selector": {
+                "from": {
+                  "anchor": "id00136"
+                },
+                "to": {
+                  "anchor": "id00140"
+                }
+              },
+              "text_sha256": "sha256:212c0128cde3f04650700ce012ce3f1d266b8f5e80e6bb2204a3472db74392a5"
             }
           }
         ]
@@ -12418,6 +12841,49 @@
       }
     },
     {
+      "id": "fl-edition-9871b227c0ec6a33b1024627673784d18dcaaa1d59f94345a5cbb93df5b63498",
+      "work_id": "fl-work-7a774ce9-3220-5aa4-9538-9840f5abf9d8",
+      "label": "Tractatus Logico-Philosophicus — wittgenstein-tractatus-ogden-6-5",
+      "language": "eng",
+      "license": "Public domain in the US (1922 publication); Project Gutenberg License for the ebook. Wayback capture 20261107233304 pinned (byte-identical; formal-logos issue #2013, 2026-11-26). Only metadata and short incipits are committed.",
+      "source_url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+      "format": "pdf",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/wittgenstein-tractatus-ogden-6-5.json",
+        "source_id": "d47c5b55-a72f-5893-8ad0-a97c9be4e717",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "eng",
+          "license": "Public domain in the US (1922 publication); Project Gutenberg License for the ebook. Wayback capture 20261107233304 pinned (byte-identical; formal-logos issue #2013, 2026-11-26). Only metadata and short incipits are committed.",
+          "retrieved_at": "2026-11-05T15:19:32Z",
+          "sha256": "sha256:c3d23024a96a24943bd4c87bdd85e543958cdb4d464a9ba51c40e41e18811951",
+          "source_id": "d47c5b55-a72f-5893-8ad0-a97c9be4e717",
+          "source_url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+          "wayback_sha256": "sha256:c3d23024a96a24943bd4c87bdd85e543958cdb4d464a9ba51c40e41e18811951",
+          "wayback_url": "https://web.archive.org/web/20261107233304id_/https://www.gutenberg.org/files/5740/5740-pdf.pdf"
+        },
+        "passages": [
+          {
+            "id": "ef98b342-3dc7-54e1-a84a-241037eb838e",
+            "label": "Ludwig Wittgenstein, Tractatus Logico-Philosophicus, 6.521-7",
+            "locator": "6.521-7 (Ogden translation, printed p. 90)",
+            "claim_locator_prefixes": [
+              "6.53",
+              "6.54"
+            ],
+            "selectors": {
+              "pdf_pages": {
+                "first": 92,
+                "last": 92
+              },
+              "text_sha256": "sha256:a6d9ae83d32c8e466d5a91fae33aed8bfe92744d0cfa006e89a7ecfdf5f56769"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "fl-edition-9975a3e672b110f51611068eb42237598a41200de7ff17433a0f9a5885c1de2f",
       "work_id": "fl-work-235966cc-024d-5630-9426-50912ce6af4f",
       "label": "Commentary on Aristotle's Physics, Books III-VIII (Columbus, Ohio: College of St. Mary of the Springs, 1958-1962); HTML edition by Joseph Kenny, O.P., on isidore.co",
@@ -12557,6 +13023,55 @@
             ],
             "selectors": {
               "pages": "3-7"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-9e5fddee31d03571808765c5bbcbd7824f3064e9d9af1643c07a5ad3aa184b67",
+      "work_id": "fl-work-8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+      "label": "The Philosophical Works of Descartes, vol. I",
+      "language": "eng",
+      "license": "Translation published 1911; public domain in the US. Wikisource page text under CC BY-SA 4.0. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://en.wikisource.org/w/index.php?title=The_Philosophical_Works_of_Decartes/Volume_1/Meditations_on_First_Philosophy/Meditation_3&oldid=15762447",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/descartes-meditation-iii-haldane-ross.json",
+        "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "eng",
+          "license": "Translation published 1911; public domain in the US. Wikisource page text under CC BY-SA 4.0. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:51Z",
+          "sha256": "sha256:479e8d24f4fbc68c20c147cbfa0e4470d8d2a456ef94ff9320b3f7fbf313754e",
+          "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+          "source_url": "https://en.wikisource.org/w/index.php?title=The_Philosophical_Works_of_Decartes/Volume_1/Meditations_on_First_Philosophy/Meditation_3&oldid=15762447",
+          "translation": {
+            "edition": "The Philosophical Works of Descartes, vol. I",
+            "translator": "Elizabeth S. Haldane and G. R. T. Ross",
+            "year": 1911
+          }
+        },
+        "passages": [
+          {
+            "id": "d48781e0-cbef-4cec-914a-57f89c83207b",
+            "label": "Meditation III in the Haldane–Ross translation",
+            "locator": "Meditation III, Haldane–Ross I 162–167 (Wikisource oldid 15762447)",
+            "claim_locator_prefixes": [
+              "Meditation III, Haldane–Ross I 162–167 (Wikisource oldid 15762447)"
+            ],
+            "selectors": {
+              "html_selector": {
+                "from": {
+                  "anchor": "162"
+                },
+                "to": {
+                  "anchor": "168"
+                }
+              },
+              "text_sha256": "sha256:95822a4ec3f3bf5588077094149e6f312e2a418f49f5f677e2012fcc64d7ac6b"
             }
           }
         ]
@@ -13417,73 +13932,6 @@
       }
     },
     {
-      "id": "fl-edition-adbfdf75b11a27366ba7824ed61346d45dc4a5dca6e9493f5775fd366a0b5151",
-      "work_id": "fl-work-4fb153f8-fccc-4b86-a83f-8e5e78602834",
-      "label": "Activity and Regulation of Various Forms of CwlJ, SleB, and YpeB Proteins in Degrading Cortex Peptidoglycan of Spores of Bacillus Species In Vitro and during Spore Germination, Journal of Bacteriology195(11),2013,2530–2540 — 4fb153f8-fccc-4b86-a83f-8e5e78602834",
-      "language": "eng",
-      "license": "Copyright2013 American Society for Microbiology; consulted PMC full-text witness. No redistribution permission asserted. Repeated fetches have varying page byte hashes but identical RESULTS extraction hashes; exact consulted bytes cached by hash. No matching Wayback witness pinned; live snapshot fragile. No article text committed.",
-      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3676066/",
-      "format": "html",
-      "formal_logos": {
-        "manifest_path": "corpus/passages/4fb153f8-fccc-4b86-a83f-8e5e78602834.json",
-        "source_id": "4fb153f8-fccc-4b86-a83f-8e5e78602834",
-        "snapshot": {
-          "encoding": "utf-8",
-          "kind": "web_snapshot",
-          "language": "eng",
-          "license": "Copyright2013 American Society for Microbiology; consulted PMC full-text witness. No redistribution permission asserted. Repeated fetches have varying page byte hashes but identical RESULTS extraction hashes; exact consulted bytes cached by hash. No matching Wayback witness pinned; live snapshot fragile. No article text committed.",
-          "retrieved_at": "2026-11-11T14:06:12Z",
-          "sha256": "sha256:72db77bdacd6501d9ec1bac1df614a4d84386c15e22ec062a056ade7f3c110b5",
-          "source_id": "4fb153f8-fccc-4b86-a83f-8e5e78602834",
-          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3676066/"
-        },
-        "passages": [
-          {
-            "id": "2730170a-efb9-4e2c-bc58-e87bd9dd0cde",
-            "label": "Li et al.2013 RESULTS",
-            "locator": "RESULTS (J Bacteriol195:2530–2540; doi10.1128/JB.00259-13)",
-            "claim_locator_prefixes": [
-              "RESULTS"
-            ],
-            "selectors": {
-              "html_selector": {
-                "heading": "RESULTS"
-              },
-              "text_sha256": "sha256:4259643958dcf10712e208473252da3144844f0813b18577391103346172f8ee"
-            }
-          },
-          {
-            "id": "3f9353eb-c2bf-41ce-a5e2-3ea87a70e2d6",
-            "label": "Li et al.2013 DISCUSSION",
-            "locator": "DISCUSSION (J Bacteriol195:2530–2540; doi10.1128/JB.00259-13)",
-            "claim_locator_prefixes": [
-              "DISCUSSION"
-            ],
-            "selectors": {
-              "html_selector": {
-                "heading": "DISCUSSION"
-              },
-              "text_sha256": "sha256:c279970db833817647f0d21dd68d15436ccb21e677d284c642c7c4ff4e168ddf"
-            }
-          },
-          {
-            "id": "74330640-b7b1-4da6-bbf0-e2fb5f49dbc4",
-            "label": "Li et al.2013 MATERIALS AND METHODS",
-            "locator": "MATERIALS AND METHODS (J Bacteriol195:2530–2540; doi10.1128/JB.00259-13)",
-            "claim_locator_prefixes": [
-              "MATERIALS AND METHODS"
-            ],
-            "selectors": {
-              "html_selector": {
-                "heading": "MATERIALS AND METHODS"
-              },
-              "text_sha256": "sha256:e8a4e5034628623638fe071e0655909973bb4ef36a73ae4c61a72164bc11ef00"
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "fl-edition-ae26bc5d3afd2af860a5d0a0fdc68eb1d931b1f766c8f4e706cf2bb6bcb2d1be",
       "work_id": "fl-work-ff1532f6-7b09-55d5-88e3-6981df3756dc",
       "label": "Philosophical Investigations — wittgenstein-philosophische-untersuchungen",
@@ -13776,6 +14224,45 @@
                   "subtype": "section"
                 }
               ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-b076dff9b6f29fcf1613f4127e0c433bea308ef2964c27457557fdfcedff66bc",
+      "work_id": "fl-work-8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+      "label": "Meditationes de prima philosophia — descartes-meditatio-ii-wikisource",
+      "language": "lat",
+      "license": "Latin text public domain; Wikisource page text under CC BY-SA 4.0. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://la.wikisource.org/w/index.php?title=Meditationes_de_prima_philosophia_(Adam_et_Tannery)/Meditatio_II&oldid=87716",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/descartes-meditatio-ii-wikisource.json",
+        "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "lat",
+          "license": "Latin text public domain; Wikisource page text under CC BY-SA 4.0. Local research copy. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:49Z",
+          "sha256": "sha256:11b44e4bb92a13e70991e9802b223437ea93e6c884800130622939cbeb475389",
+          "source_id": "8ac0e273-75c8-4229-8e61-b3ad1507b9ff",
+          "source_url": "https://la.wikisource.org/w/index.php?title=Meditationes_de_prima_philosophia_(Adam_et_Tannery)/Meditatio_II&oldid=87716"
+        },
+        "passages": [
+          {
+            "id": "00409f40-f3fc-4340-85d9-6a9d5605d1eb",
+            "label": "Meditation II in the Latin Wikisource transcription",
+            "locator": "Meditatio II, AT VII 23–34 (Wikisource oldid 87716)",
+            "claim_locator_prefixes": [
+              "Meditatio II, AT VII 28–29, §§7–9"
+            ],
+            "selectors": {
+              "html_selector": {
+                "element_id": "mw-content-text"
+              },
+              "text_sha256": "sha256:ded16237d3ddd7140df16d872eab665d90c8f4b377dcafe5a907e0cf9a8a802a"
             }
           }
         ]
@@ -15633,6 +16120,47 @@
                 "element_id": "text-pane"
               },
               "text_sha256": "sha256:1bff0e15acc2d08e6609c0fb70dce1e52470949253e1a2ea2333fa8f6476cb5e"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-c399a8d2f2df24fb6418ae2a11ac90c0a6d84c09145265960bca9c26868fc436",
+      "work_id": "fl-work-3dba6cf4-271a-4cd9-8a18-7ff830520b32",
+      "label": "Disputationes metaphysicae — suarez-dm-xxxi-13-17-18",
+      "language": "lat",
+      "license": "The Latin work is in the public domain. The Castellote–Renemann PDF (September 2020 version) credits the digital editors. No license for redistribution of their edition is asserted. Only metadata, hashes and a short incipit are committed; the bytes are the pinned local research copy suarez-dm-xxxi-castellote-renemann-2020-09 of formal-logos-sources.",
+      "source_url": "https://homepage.ruhr-uni-bochum.de/Michael.Renemann/suarez/d31.pdf",
+      "format": "pdf",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/suarez-dm-xxxi-13-17-18.json",
+        "source_id": "3dba6cf4-271a-4cd9-8a18-7ff830520b32",
+        "snapshot": {
+          "encoding": "utf-8",
+          "kind": "web_snapshot",
+          "language": "lat",
+          "license": "The Latin work is in the public domain. The Castellote–Renemann PDF (September 2020 version) credits the digital editors. No license for redistribution of their edition is asserted. Only metadata, hashes and a short incipit are committed; the bytes are the pinned local research copy suarez-dm-xxxi-castellote-renemann-2020-09 of formal-logos-sources.",
+          "retrieved_at": "2026-11-26T00:40:45Z",
+          "sha256": "sha256:1df6c70b32cdf1098f300e8dd86d5adbebed21e96e22110217b24fcfc44bfdd9",
+          "source_id": "3dba6cf4-271a-4cd9-8a18-7ff830520b32",
+          "source_url": "https://homepage.ruhr-uni-bochum.de/Michael.Renemann/suarez/d31.pdf"
+        },
+        "passages": [
+          {
+            "id": "f87d414b-80ca-4726-aeb2-fe458d83f5af",
+            "label": "Francisco Suárez, Disputationes metaphysicae XXXI.13 on unreceived created esse and its limitation",
+            "locator": "DM XXXI.13 §§17–18, physical PDF pp. 80–81 (also contains the end of §16 and the start of §19)",
+            "claim_locator_prefixes": [
+              "DM XXXI.13 §17",
+              "DM XXXI.13 §18"
+            ],
+            "selectors": {
+              "pdf_pages": {
+                "first": 80,
+                "last": 81
+              },
+              "text_sha256": "sha256:b707b5a9213fbeabf5d5d85e8b73067ac83b8daef1fa724a62d32b86783f8782"
             }
           }
         ]
@@ -19819,45 +20347,6 @@
       }
     },
     {
-      "id": "fl-edition-f6e51656595fdc4672473d913a55d56620d5c34fe106a70e1be3e20e6f06f6e9",
-      "work_id": "fl-work-d148e888-733b-5c82-8557-f453930be43d",
-      "label": "Infinitism in Epistemology, Internet Encyclopedia of Philosophy — klein-turri-infinitism",
-      "language": "eng",
-      "license": "Copyright Peter D. Klein, John Turri and Internet Encyclopedia of Philosophy. Public author-coauthored scholarly exposition; only hashes, short incipit, locators and analytical paraphrases committed, no full-text redistribution. Byte hash re-pinned 2026-11-05 from sha256:d32fb3a1b27855432249179fdf86c1ba272f3ce9528b737ab826b5b7cf8c65bf after the live page drifted (main CI run 42002902785); the extracted text still matches the unchanged text_sha256, so only sha256 changed. No Wayback capture of this page is pinned yet, so the snapshot stays fragile.",
-      "source_url": "https://iep.utm.edu/inf-epis/",
-      "format": "html",
-      "formal_logos": {
-        "manifest_path": "corpus/passages/klein-turri-infinitism.json",
-        "source_id": "d148e888-733b-5c82-8557-f453930be43d",
-        "snapshot": {
-          "encoding": "utf-8",
-          "kind": "web_snapshot",
-          "language": "eng",
-          "license": "Copyright Peter D. Klein, John Turri and Internet Encyclopedia of Philosophy. Public author-coauthored scholarly exposition; only hashes, short incipit, locators and analytical paraphrases committed, no full-text redistribution. Byte hash re-pinned 2026-11-05 from sha256:d32fb3a1b27855432249179fdf86c1ba272f3ce9528b737ab826b5b7cf8c65bf after the live page drifted (main CI run 42002902785); the extracted text still matches the unchanged text_sha256, so only sha256 changed. No Wayback capture of this page is pinned yet, so the snapshot stays fragile.",
-          "retrieved_at": "2026-10-28T20:18:44Z",
-          "sha256": "sha256:9c78547cf7b03474b8d7a2e0d19e3dcd8afbbca01c89da299689d427b7676c4d",
-          "source_id": "d148e888-733b-5c82-8557-f453930be43d",
-          "source_url": "https://iep.utm.edu/inf-epis/"
-        },
-        "passages": [
-          {
-            "id": "39a1f43a-0bfd-5ea0-b517-87c29e4331b8",
-            "label": "Peter D. Klein and John Turri, Infinitism in Epistemology, Infinitism in Epistemology, sections…",
-            "locator": "Infinitism in Epistemology, sections 1–4 and references",
-            "claim_locator_prefixes": [
-              "§"
-            ],
-            "selectors": {
-              "html_selector": {
-                "heading": "Infinitism in Epistemology"
-              },
-              "text_sha256": "sha256:e8507aa40db86b12815f8038227f2a20297ec266748d8753352380a6a90bb79d"
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "fl-edition-f6f8129226ad833c5d0050bc278022a5ad2f6fa5b118aa9c4e6a50a94ff43313",
       "work_id": "fl-work-447910c6-269d-54a7-901e-1c7ad5306d07",
       "label": "Codex Iuris Canonici — codex-iuris-canonici-1983",
@@ -20563,6 +21052,52 @@
                 "heading": "Theory GoedelVariantHOML1"
               },
               "text_sha256": "sha256:7ce10ccc896c36f790018d2a120b411ab4f80a40fa7d605d03db55207162f646"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-edition-fc2812d0a445a9abb5eb5e30659ea25fd4595efeabef91cf7b6a99556483dae4",
+      "work_id": "fl-work-c77377cf-501b-56c6-be40-b518e9aad101",
+      "label": "Summa theologiae — aquinas-st-i-q104-a3-corpus-thomisticum",
+      "language": "lat",
+      "license": "Leonine text (Rome, 1889) public domain. Electronic edition © 2019 Fundación Tomás de Aquino (Corpus Thomisticum, ed. Enrique Alarcón), all rights reserved for this electronic edition. Local research copy; no redistribution permission asserted. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+      "source_url": "https://www.corpusthomisticum.org/sth1103.html",
+      "format": "html",
+      "formal_logos": {
+        "manifest_path": "corpus/passages/aquinas-st-i-q104-a3-corpus-thomisticum.json",
+        "source_id": "c77377cf-501b-56c6-be40-b518e9aad101",
+        "snapshot": {
+          "encoding": "iso-8859-1",
+          "kind": "web_snapshot",
+          "language": "lat",
+          "license": "Leonine text (Rome, 1889) public domain. Electronic edition © 2019 Fundación Tomás de Aquino (Corpus Thomisticum, ed. Enrique Alarcón), all rights reserved for this electronic edition. Local research copy; no redistribution permission asserted. Witness bytes from Formal Logos Sources PR #26; retrieved_at records the UTC timestamp of local object receipt. No matching Wayback fallback was supplied with this witness.",
+          "retrieved_at": "2026-11-26T15:31:52Z",
+          "sha256": "sha256:5736abad11534d6a5ebb3fa0c76ff5df228d6558cbb69163f5f437523f2c2ed1",
+          "source_id": "c77377cf-501b-56c6-be40-b518e9aad101",
+          "source_url": "https://www.corpusthomisticum.org/sth1103.html"
+        },
+        "passages": [
+          {
+            "id": "802f8e22-c2da-4f9d-b2fe-33db5749323a",
+            "label": "Summa theologiae I q.104 a.3 in the Leonine edition",
+            "locator": "I q.104 a.3 (Corpus Thomisticum 32775–32782)",
+            "claim_locator_prefixes": [
+              "I q.104 a.3 ad 1",
+              "I q.104 a.3 ad 3",
+              "I q.104 a.3 co."
+            ],
+            "selectors": {
+              "html_selector": {
+                "from": {
+                  "anchor": "32775"
+                },
+                "to": {
+                  "anchor": "32783"
+                }
+              },
+              "text_sha256": "sha256:2ef949e7f2221c5b73a024ab21549e14f647e283796968c3be6872668b463a4c"
             }
           }
         ]
@@ -28784,7 +29319,7 @@
           "cited_at": [
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 2546,
+              "line": 2548,
               "label": "Hübel et al., eq. 1 and figs. 1–3"
             }
           ]
@@ -28854,7 +29389,7 @@
           "cited_at": [
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 2554,
+              "line": 2556,
               "label": "Guerreiro et al., figs. 2–4"
             }
           ]
@@ -29155,6 +29690,21 @@
       ]
     },
     {
+      "id": "doi:10.1007/s11097-025-10082-7",
+      "cited_urls": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s11097-025-10082-7",
+          "cited_at": [
+            {
+              "path": "docs/notes/interactivist-apprehension.md",
+              "line": 60,
+              "label": "Interactivism mechanized (2025)"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "doi:10.1007/s11098-016-0657-8",
       "cited_urls": [
         {
@@ -29177,7 +29727,7 @@
           "cited_at": [
             {
               "path": "docs/notes/sustaining-vs-existential-inertia.md",
-              "line": 1546,
+              "line": 1768,
               "label": "Beaudoin's publisher abstract"
             }
           ]
@@ -29192,7 +29742,7 @@
           "cited_at": [
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 1687,
+              "line": 1689,
               "label": "Peijnenburg and Atkinson, §2, equations (9)–(16)"
             }
           ]
@@ -29300,7 +29850,7 @@
           "cited_at": [
             {
               "path": "docs/notes/sustaining-vs-existential-inertia.md",
-              "line": 1437,
+              "line": 1659,
               "label": "Vander Laan, “Persistence and divine conservation,” abstract"
             }
           ]
@@ -29518,6 +30068,21 @@
       ]
     },
     {
+      "id": "doi:10.1093/oso/9780198779636.003.0001",
+      "cited_urls": [
+        {
+          "url": "https://doi.org/10.1093/oso/9780198779636.003.0001",
+          "cited_at": [
+            {
+              "path": "docs/notes/explanatory-closure-745.md",
+              "line": 123,
+              "label": "Dupré and Nicholson, ch. 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "doi:10.1103/physrevd.108.023506",
       "cited_urls": [
         {
@@ -29624,6 +30189,21 @@
       ]
     },
     {
+      "id": "doi:10.1111/mila.70011",
+      "cited_urls": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/mila.70011",
+          "cited_at": [
+            {
+              "path": "docs/notes/interactivist-apprehension.md",
+              "line": 85,
+              "label": "Error detection is not necessary for representation (2026)"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "doi:10.1111/phis.12074",
       "cited_urls": [
         {
@@ -29679,7 +30259,7 @@
           "cited_at": [
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 2504,
+              "line": 2506,
               "label": "ALICE, §4, eq. 3 and §4.1, figs. 3 and 5"
             }
           ]
@@ -30185,7 +30765,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2844,
+              "line": 2846,
               "label": "Metaphysics IX.6, 1048b18–35, and IX.8, 1050a21–b2"
             },
             {
@@ -30278,6 +30858,36 @@
       ]
     },
     {
+      "id": "https://classics.mit.edu/Aristotle/physics.8.viii.html",
+      "cited_urls": [
+        {
+          "url": "https://classics.mit.edu/Aristotle/physics.8.viii.html",
+          "cited_at": [
+            {
+              "path": "docs/notes/load-bearing-terms.md",
+              "line": 583,
+              "label": "Physics VIII.4–5, Hardie and Gaye translation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://classics.mit.edu/Aristotle/soul.2.ii.html",
+      "cited_urls": [
+        {
+          "url": "https://classics.mit.edu/Aristotle/soul.2.ii.html",
+          "cited_at": [
+            {
+              "path": "docs/notes/self-apprehension-and-reception.md",
+              "line": 224,
+              "label": "Book II, Part 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://classics.mit.edu/Aristotle/soul.3.iii.html",
       "cited_urls": [
         {
@@ -30287,6 +30897,11 @@
               "path": "docs/notes/optimal-creation-choice.md",
               "line": 1964,
               "label": "De anima III.9–10, especially 432b26–433a26"
+            },
+            {
+              "path": "docs/notes/self-apprehension-and-reception.md",
+              "line": 115,
+              "label": "J. A. Smith translation, Book III"
             }
           ]
         }
@@ -30348,6 +30963,21 @@
       ]
     },
     {
+      "id": "https://consc.net/papers/emergence.pdf",
+      "cited_urls": [
+        {
+          "url": "https://consc.net/papers/emergence.pdf",
+          "cited_at": [
+            {
+              "path": "docs/notes/apprehension-and-emergence.md",
+              "line": 190,
+              "label": "§§1–2, PDF pp. 1–4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://consc.net/papers/idealism.pdf",
       "cited_urls": [
         {
@@ -30368,6 +30998,21 @@
               "path": "docs/notes/mind-physicalism-fork-419.md",
               "line": 842,
               "label": "Chalmers, Idealism and the Mind-Body Problem, pp.23–24, on the identity and nonidentity proposals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://consc.net/papers/qualia.html",
+      "cited_urls": [
+        {
+          "url": "https://consc.net/papers/qualia.html",
+          "cited_at": [
+            {
+              "path": "docs/notes/apprehension-and-emergence.md",
+              "line": 198,
+              "label": "Absent Qualia, Fading Qualia, Dancing Qualia, §§3–5"
             }
           ]
         }
@@ -30656,7 +31301,7 @@
           "cited_at": [
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 1193,
+              "line": 1207,
               "label": "Descartes, Meditation VI, Haldane–Ross translation"
             }
           ]
@@ -30669,6 +31314,11 @@
         {
           "url": "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_1",
           "cited_at": [
+            {
+              "path": "docs/notes/load-bearing-terms.md",
+              "line": 690,
+              "label": "Spinoza, Ethics I, definition 1, props. 6–8 and prop. 25 scholium"
+            },
             {
               "path": "docs/notes/moral-governance-intellect-will.md",
               "line": 104,
@@ -30989,7 +31639,7 @@
           "cited_at": [
             {
               "path": "docs/notes/existence-in-essence-identity.md",
-              "line": 672
+              "line": 733
             }
           ]
         }
@@ -31003,7 +31653,7 @@
           "cited_at": [
             {
               "path": "docs/notes/existence-in-essence-identity.md",
-              "line": 680
+              "line": 741
             }
           ]
         }
@@ -31090,6 +31740,7 @@
             "fl-work-3dba6cf4-271a-4cd9-8a18-7ff830520b32"
           ],
           "edition_ids": [
+            "fl-edition-c399a8d2f2df24fb6418ae2a11ac90c0a6d84c09145265960bca9c26868fc436",
             "suarez-dm-xxxi-castellote-renemann-2020-09"
           ],
           "cited_at": [
@@ -31106,6 +31757,7 @@
             "fl-work-3dba6cf4-271a-4cd9-8a18-7ff830520b32"
           ],
           "edition_ids": [
+            "fl-edition-c399a8d2f2df24fb6418ae2a11ac90c0a6d84c09145265960bca9c26868fc436",
             "suarez-dm-xxxi-castellote-renemann-2020-09"
           ],
           "cited_at": [
@@ -31141,7 +31793,7 @@
             "fl-work-d148e888-733b-5c82-8557-f453930be43d"
           ],
           "edition_ids": [
-            "fl-edition-f6e51656595fdc4672473d913a55d56620d5c34fe106a70e1be3e20e6f06f6e9"
+            "fl-edition-69b2d69979568b4dd5440b0324b3784b1b6949378bb55d57dddbba7782adecc8"
           ],
           "cited_at": [
             {
@@ -31449,7 +32101,7 @@
           "cited_at": [
             {
               "path": "docs/notes/sustaining-vs-existential-inertia.md",
-              "line": 1218,
+              "line": 1440,
               "label": "Feser response"
             }
           ]
@@ -31464,7 +32116,7 @@
           "cited_at": [
             {
               "path": "docs/notes/ca-horizontal-support.md",
-              "line": 463,
+              "line": 476,
               "label": "Schmid, response to Hsiao and Sanders (2021), §§2.1–2.4, 4.1"
             }
           ]
@@ -31895,6 +32547,21 @@
       ]
     },
     {
+      "id": "https://philpapers.org/archive/DIXWIT.pdf",
+      "cited_urls": [
+        {
+          "url": "https://philpapers.org/archive/DIXWIT.pdf",
+          "cited_at": [
+            {
+              "path": "docs/notes/contractive-borrowed-power-1378.md",
+              "line": 751,
+              "label": "Dixon, §3"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://philpapers.org/archive/OPPOCA-2.pdf",
       "cited_urls": [
         {
@@ -32028,7 +32695,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 4107,
+              "line": 4109,
               "label": "SEP higher-order consciousness survey, §6"
             }
           ]
@@ -32045,6 +32712,21 @@
               "path": "docs/notes/self-undermining-views.md",
               "line": 737,
               "label": "SEP Convention, §2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://plato.stanford.edu/entries/death/",
+      "cited_urls": [
+        {
+          "url": "https://plato.stanford.edu/entries/death/#DeaExi",
+          "cited_at": [
+            {
+              "path": "docs/notes/explanatory-closure-745.md",
+              "line": 124,
+              "label": "Identity and survival dispute"
             }
           ]
         }
@@ -32103,7 +32785,7 @@
           "cited_at": [
             {
               "path": "docs/notes/existence-in-essence-identity.md",
-              "line": 687
+              "line": 748
             },
             {
               "path": "docs/notes/foundational-absence-warrant.md",
@@ -32121,7 +32803,7 @@
           "cited_at": [
             {
               "path": "docs/notes/existence-in-essence-identity.md",
-              "line": 682
+              "line": 743
             }
           ]
         }
@@ -32238,6 +32920,21 @@
       ]
     },
     {
+      "id": "https://plato.stanford.edu/entries/logic-provability/",
+      "cited_urls": [
+        {
+          "url": "https://plato.stanford.edu/entries/logic-provability/#CharModaSoun",
+          "cited_at": [
+            {
+              "path": "docs/notes/contractive-borrowed-power-1378.md",
+              "line": 710,
+              "label": "Provability Logic, §3.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://plato.stanford.edu/entries/logical-pluralism/",
       "cited_urls": [
         {
@@ -32338,7 +33035,7 @@
           "cited_at": [
             {
               "path": "docs/notes/existence-in-essence-identity.md",
-              "line": 690
+              "line": 751
             }
           ]
         }
@@ -32357,7 +33054,7 @@
             },
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 3466,
+              "line": 3468,
               "label": "Emergent Properties"
             }
           ]
@@ -32432,7 +33129,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 4110,
+              "line": 4112,
               "label": "phenomenological self-consciousness entry, §1"
             }
           ]
@@ -32477,7 +33174,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 3756,
+              "line": 3758,
               "label": "SEP, Truthmakers, sections 2.2–2.3"
             }
           ]
@@ -32508,7 +33205,7 @@
             "fl-work-4fb153f8-fccc-4b86-a83f-8e5e78602834"
           ],
           "edition_ids": [
-            "fl-edition-adbfdf75b11a27366ba7824ed61346d45dc4a5dca6e9493f5775fd366a0b5151"
+            "fl-edition-584372de119638495d65476c3989a59ce628f927164fb2176865539d15799a06"
           ],
           "cited_at": [
             {
@@ -32558,7 +33255,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2843,
+              "line": 2845,
               "label": "De anima II.4, 415a22–b7 and 416b9–29"
             }
           ]
@@ -32768,7 +33465,7 @@
           "cited_at": [
             {
               "path": "docs/naturalistic-moral-realism.md",
-              "line": 267
+              "line": 279
             }
           ]
         }
@@ -32787,7 +33484,7 @@
             },
             {
               "path": "docs/notes/existence-in-essence-identity.md",
-              "line": 670
+              "line": 731
             }
           ]
         }
@@ -32920,6 +33617,11 @@
           "url": "https://web.ics.purdue.edu/~drkelly/StrawsonRealisticPhysicalism2006.pdf",
           "cited_at": [
             {
+              "path": "docs/notes/apprehension-and-emergence.md",
+              "line": 208,
+              "label": "pp. 13–25, especially p. 21 and §5, pp. 24–25"
+            },
+            {
               "path": "docs/notes/mind-physicalism-fork-419.md",
               "line": 146,
               "label": "Strawson, “Realistic Monism” (2006), §§3–5, pp.13–26"
@@ -32957,7 +33659,7 @@
           "cited_at": [
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 1772,
+              "line": 1774,
               "label": "Avicenna, The Healing, I.6, Marmura translation, PDF pp. 3–4"
             }
           ]
@@ -32972,7 +33674,7 @@
           "cited_at": [
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 1185,
+              "line": 1199,
               "label": "Grice, “Meaning” (1957)"
             }
           ]
@@ -33090,7 +33792,7 @@
           "cited_at": [
             {
               "path": "docs/notes/sustaining-vs-existential-inertia.md",
-              "line": 1386,
+              "line": 1608,
               "label": "Van Inwagen, “The Possibility of Resurrection,” pp. 117–119"
             }
           ]
@@ -33288,7 +33990,7 @@
           "cited_at": [
             {
               "path": "docs/notes/sustaining-vs-existential-inertia.md",
-              "line": 1297,
+              "line": 1519,
               "label": "article"
             }
           ]
@@ -33372,12 +34074,12 @@
           "cited_at": [
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 2026,
+              "line": 2028,
               "label": "Aquinas, De ente et essentia, §69875"
             },
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 2582,
+              "line": 2584,
               "label": "De ente, cap. 4, §69875"
             }
           ]
@@ -33485,7 +34187,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2853,
+              "line": 2855,
               "label": "SCG I.28 nn.1–4, 23773–23776"
             },
             {
@@ -33540,12 +34242,12 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2766,
+              "line": 2768,
               "label": "Latin text"
             },
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2781,
+              "line": 2783,
               "label": "SCG I.97 n.3, 24394"
             }
           ]
@@ -33707,6 +34409,11 @@
               "path": "docs/notes/intentionality-943.md",
               "line": 219,
               "label": "author PDF"
+            },
+            {
+              "path": "docs/notes/noncognitive-semantic-grounding.md",
+              "line": 96,
+              "label": "author-hosted chapter"
             }
           ]
         }
@@ -33794,7 +34501,7 @@
           "cited_at": [
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 1204,
+              "line": 1218,
               "label": "Reid, Inquiry VI.20 and VI.24, Bennett's explicitly modernized version"
             }
           ]
@@ -33945,6 +34652,36 @@
               "path": "docs/notes/ultimate-explanation-and-knowledge-737.md",
               "line": 371,
               "label": "consulted text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D35",
+      "cited_urls": [
+        {
+          "url": "https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D35",
+          "cited_at": [
+            {
+              "path": "docs/notes/causal-perfection-transfer.md",
+              "line": 10137,
+              "label": "I d.35, nn.7–8, 21, 25 and 27–32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D8/Q4",
+      "cited_urls": [
+        {
+          "url": "https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D8/Q4",
+          "cited_at": [
+            {
+              "path": "docs/notes/causal-perfection-transfer.md",
+              "line": 10136,
+              "label": "Ordinatio I d.8 p.1 q.4, nn.193–194 and 213–217"
             }
           ]
         }
@@ -34917,7 +35654,7 @@
           "cited_at": [
             {
               "path": "docs/notes/existence-in-essence-identity.md",
-              "line": 667
+              "line": 728
             },
             {
               "path": "docs/notes/foundational-absence-warrant.md",
@@ -34957,7 +35694,7 @@
           "cited_at": [
             {
               "path": "docs/notes/existence-in-essence-identity.md",
-              "line": 668
+              "line": 729
             },
             {
               "path": "docs/notes/necessary-being-five-senses.md",
@@ -34987,7 +35724,7 @@
           "cited_at": [
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 2179,
+              "line": 2181,
               "label": "Aquinas, ST I, q.3, a.4"
             }
           ]
@@ -35029,7 +35766,7 @@
             },
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2853,
+              "line": 2855,
               "label": "ST I q.4 a.2 co., ad 3"
             },
             {
@@ -35049,14 +35786,24 @@
           ],
           "cited_at": [
             {
+              "path": "docs/notes/apprehension-and-emergence.md",
+              "line": 248,
+              "label": "q.4 a.2"
+            },
+            {
               "path": "docs/notes/causal-perfection-transfer.md",
               "line": 2361,
               "label": "ST I q.4 a.2, co. and ad 3"
             },
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2768,
+              "line": 2770,
               "label": "English text"
+            },
+            {
+              "path": "docs/notes/supplied-inference-and-intellect.md",
+              "line": 150,
+              "label": "Aquinas, ST I q.4 a.2, body"
             },
             {
               "path": "docs/notes/will-versus-chance.md",
@@ -35144,7 +35891,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2861,
+              "line": 2863,
               "label": "ST I q.6 a.3 co. and ad 1–2"
             },
             {
@@ -35212,12 +35959,12 @@
           "cited_at": [
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 2026,
+              "line": 2028,
               "label": "ST I, q.7, aa.1–2"
             },
             {
               "path": "docs/notes/contingency-receptivity-c2.md",
-              "line": 2204,
+              "line": 2206,
               "label": "Aquinas, ST I, q.7, aa.1–2"
             }
           ]
@@ -35283,7 +36030,7 @@
           "cited_at": [
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 716,
+              "line": 730,
               "label": "q.13 a.7"
             },
             {
@@ -35304,7 +36051,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2797,
+              "line": 2799,
               "label": "ST I q.13 a.7 co., ad 3, ad 6"
             },
             {
@@ -35314,7 +36061,7 @@
             },
             {
               "path": "docs/notes/psr-self-application-756.md",
-              "line": 2073,
+              "line": 2262,
               "label": "Primary text"
             }
           ]
@@ -35340,7 +36087,7 @@
             },
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 710,
+              "line": 724,
               "label": "ST I q.14"
             },
             {
@@ -35357,6 +36104,32 @@
               "path": "docs/notes/optimal-creation-choice.md",
               "line": 2154,
               "label": "q.14 a.8 co./ad 1, 3 and a.16 co./ad 1"
+            },
+            {
+              "path": "docs/notes/self-apprehension-and-reception.md",
+              "line": 125,
+              "label": "Question 14"
+            }
+          ]
+        },
+        {
+          "url": "https://www.newadvent.org/summa/1014.htm#article1",
+          "work_ids": [
+            "fl-work-c77377cf-501b-56c6-be40-b518e9aad101"
+          ],
+          "edition_ids": [
+            "newadvent-summa-2009-1014"
+          ],
+          "cited_at": [
+            {
+              "path": "docs/notes/apprehension-and-emergence.md",
+              "line": 245,
+              "label": "ST I q.14 a.1, replies 1–3"
+            },
+            {
+              "path": "docs/notes/supplied-inference-and-intellect.md",
+              "line": 153,
+              "label": "I q.14 a.1, replies 1–3"
             }
           ]
         },
@@ -35444,6 +36217,11 @@
           ],
           "cited_at": [
             {
+              "path": "docs/notes/causal-perfection-transfer.md",
+              "line": 10134,
+              "label": "ST I q.15 a.2, body and replies"
+            },
+            {
               "path": "docs/notes/teleology-first-mover.md",
               "line": 1047,
               "label": "Q.15 a.2 co./ad 1–4"
@@ -35513,22 +36291,22 @@
             },
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2765,
+              "line": 2767,
               "label": "English text"
             },
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2781,
+              "line": 2783,
               "label": "ST I q.18 a.1 co., ad 2; a.2 co., ad 2; a.3 co., ad 1–3"
             },
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2845,
+              "line": 2847,
               "label": "ST I q.18 a.2 co. and a.3 ad 1–3"
             },
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 715,
+              "line": 729,
               "label": "q.18 a.3"
             }
           ]
@@ -35594,7 +36372,7 @@
             },
             {
               "path": "docs/notes/psr-self-application-756.md",
-              "line": 2082,
+              "line": 2271,
               "label": "Primary text"
             },
             {
@@ -35710,12 +36488,12 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2767,
+              "line": 2769,
               "label": "English text"
             },
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 712,
+              "line": 726,
               "label": "q.25 a.1"
             },
             {
@@ -35747,7 +36525,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2797,
+              "line": 2799,
               "label": "ST I q.25 a.1 ad 2–3"
             },
             {
@@ -36156,7 +36934,7 @@
           "cited_at": [
             {
               "path": "docs/notes/causal-perfection-transfer.md",
-              "line": 2797,
+              "line": 2799,
               "label": "ST I q.45 a.3 co., ad 1–3"
             },
             {
@@ -36171,7 +36949,7 @@
             },
             {
               "path": "docs/notes/psr-self-application-756.md",
-              "line": 2061,
+              "line": 2250,
               "label": "Primary text"
             }
           ]
@@ -36250,7 +37028,7 @@
           "cited_at": [
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 714,
+              "line": 728,
               "label": "q.54 a.1"
             }
           ]
@@ -36339,7 +37117,7 @@
           "cited_at": [
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 713,
+              "line": 727,
               "label": "q.79 aa.1–2"
             }
           ]
@@ -36394,6 +37172,43 @@
               "path": "docs/notes/divine-veracity-1410.md",
               "line": 528,
               "label": "Aquinas, ST I q.85"
+            }
+          ]
+        },
+        {
+          "url": "https://www.newadvent.org/summa/1085.htm#article4",
+          "work_ids": [
+            "fl-work-c77377cf-501b-56c6-be40-b518e9aad101"
+          ],
+          "edition_ids": [
+            "newadvent-summa-2009-1085"
+          ],
+          "cited_at": [
+            {
+              "path": "docs/notes/causal-perfection-transfer.md",
+              "line": 10135,
+              "label": "ST I q.85 a.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.newadvent.org/summa/1087.htm",
+      "cited_urls": [
+        {
+          "url": "https://www.newadvent.org/summa/1087.htm",
+          "work_ids": [
+            "fl-work-c77377cf-501b-56c6-be40-b518e9aad101"
+          ],
+          "edition_ids": [
+            "newadvent-summa-2009-1087"
+          ],
+          "cited_at": [
+            {
+              "path": "docs/notes/self-apprehension-and-reception.md",
+              "line": 251,
+              "label": "Question 87"
             }
           ]
         }
@@ -36747,7 +37562,7 @@
             },
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 1175,
+              "line": 1189,
               "label": "Aquinas, ST II–II q.110"
             }
           ]
@@ -36768,7 +37583,7 @@
           "cited_at": [
             {
               "path": "docs/notes/divine-veracity-1410.md",
-              "line": 1179,
+              "line": 1193,
               "label": "Q.111 a.1"
             }
           ]
@@ -36840,7 +37655,7 @@
           "cited_at": [
             {
               "path": "docs/notes/sustaining-vs-existential-inertia.md",
-              "line": 1369,
+              "line": 1591,
               "label": "History of the cast, “War and peace”"
             }
           ]
@@ -36855,7 +37670,7 @@
           "cited_at": [
             {
               "path": "docs/notes/sustaining-vs-existential-inertia.md",
-              "line": 1370,
+              "line": 1592,
               "label": "making Fern, “Improving on the original”"
             }
           ]
@@ -36922,6 +37737,21 @@
               "path": "docs/notes/modal-grounding-priority-950.md",
               "line": 464,
               "label": "Locke, Essay IV.xi §§13–14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.researchgate.net/publication/235734046_Biosemantics",
+      "cited_urls": [
+        {
+          "url": "https://www.researchgate.net/publication/235734046_Biosemantics",
+          "cited_at": [
+            {
+              "path": "docs/notes/apprehension-and-emergence.md",
+              "line": 170,
+              "label": "§II, pp. 283–288 and §V, pp. 294–297"
             }
           ]
         }
@@ -37133,7 +37963,7 @@
           "cited_at": [
             {
               "path": "docs/notes/productive-store-1378.md",
-              "line": 269,
+              "line": 277,
               "label": "Primary report, pp. 81–82, 91–93, 98–99"
             }
           ]
@@ -37158,6 +37988,6 @@
   ],
   "formal_logos": {
     "repository": "moritzbrantner/formal-logos",
-    "revision": "190a6bd0c7a9db35851c73a0df8d4c09adb882ed"
+    "revision": "8ee3364e3af978300896e4eef059a8fe59e8a151"
   }
 }
