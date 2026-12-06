@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   rust:
-    uses: moritzbrantner/reusable-workflows/.github/workflows/command-validation.yml@d77384e3c951567e1c61f3e2ccc5028123b9e2b1 # main
+    uses: moritzbrantner/reusable-workflows/.github/workflows/command-validation.yml@1b2d816a3ffc63312df65fa80509e1042a18a62a # main
     with:
       setup_command: command -v pdftotext >/dev/null || (sudo apt-get update && sudo apt-get install -y poppler-utils)
       command: |
