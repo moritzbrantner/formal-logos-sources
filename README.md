@@ -7,16 +7,16 @@ This repository prepares **source artifacts**, not philosophical propositions or
 ## Catalogue and research connections
 
 The committed catalogue covers Formal Logos revision
-[`190a6bd0c7a9db35851c73a0df8d4c09adb882ed`](https://github.com/moritzbrantner/formal-logos/tree/190a6bd0c7a9db35851c73a0df8d4c09adb882ed):
+[`8ee3364e3af978300896e4eef059a8fe59e8a151`](https://github.com/moritzbrantner/formal-logos/tree/8ee3364e3af978300896e4eef059a8fe59e8a151):
 
 | Recorded metadata | Count |
 | --- | ---: |
 | Author attribution strings | 132 |
 | Bibliographic works after three reviewed groupings | 167 |
 | Original Formal Logos source records | 170 |
-| Referenced witness editions | 316 |
-| Registered passages | 554 |
-| Sources without registered passages | 22 |
+| Referenced witness editions | 327 |
+| Registered passages | 568 |
+| Sources without registered passages | 19 |
 
 Author entries preserve the original attribution, including joint authors and institutions;
 they do not infer person identity, life dates, or deceased status. Curated person profiles
@@ -28,7 +28,7 @@ describe the registered inventory, not complete bibliographies, reading coverage
 The two initial generated views expose existing Aquinas research:
 
 - [Knowledge and immateriality, ST I q.14 a.1](reports/aquinas-knowledge.md): includes the existing reading with 0 direct argument consumers.
-- [Will and intellect, ST I q.19 a.1](reports/aquinas-will.md): includes the existing reading with 57 direct argument consumers.
+- [Will and intellect, ST I q.19 a.1](reports/aquinas-will.md): includes the existing reading with 81 direct argument consumers.
 
 Each view links the exact source passage, claims, statements, definitions,
 disambiguations, consuming arguments and existing research attempts. Interpretation and
@@ -44,7 +44,7 @@ cargo run --locked -- authors --name 'Thomas Aquinas'
 
 # Import an exact local Formal Logos commit. HEAD is also accepted and resolved once.
 cargo run --locked -- import --formal-logos ../formal-logos \
-  --revision 190a6bd0c7a9db35851c73a0df8d4c09adb882ed
+  --revision 8ee3364e3af978300896e4eef059a8fe59e8a151
 
 # Uses the revision recorded in the catalogue, even when the checkout has moved on.
 cargo run --locked -- connections --formal-logos ../formal-logos \
