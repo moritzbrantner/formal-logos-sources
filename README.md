@@ -46,6 +46,9 @@ cargo run --locked -- authors --name 'Thomas Aquinas'
 cargo run --locked -- import --formal-logos ../formal-logos \
   --revision 190a6bd0c7a9db35851c73a0df8d4c09adb882ed
 
+# Report differences without changing the catalogue. The default target is local main.
+cargo run --locked -- freshness --formal-logos ../formal-logos --revision main
+
 # Uses the revision recorded in the catalogue, even when the checkout has moved on.
 cargo run --locked -- connections --formal-logos ../formal-logos \
   --source AQUINAS-ST --locator 'I q.19 a.1' --format markdown
@@ -55,6 +58,17 @@ cargo run --locked -- connections --formal-logos ../formal-logos \
 mapping). The three explicit groupings concern the *Tractatus*, *Philosophical
 Investigations*, and Ayer's *Language, Truth and Logic*. Every source UUID and original
 source title is retained. Shared URLs and similar names never merge works automatically.
+The `freshness` command compares the catalogue with the projection at its recorded
+commit and with the requested local Formal Logos revision. JSON output reports added,
+changed, removed and unchanged records for source metadata (including upstream-only
+notes and edition URNs), passage manifests, immutable witness editions, passage
+locators/selectors, work groupings, source attributions and claim provenance fields.
+`stale` means the target revision differs; `broken_references` instead means the
+catalogue disagrees with its **own pinned** upstream projection. Neither is a claim
+that source bytes are available or have been checked. The command reads Git objects
+with lazy fetching disabled, never downloads witnesses, never writes either repository,
+and errors if a required pinned commit or blob is absent.
+
 The import is deterministic and repeatable; local works, independent author records and
 acquired PDF and HTML editions are preserved. A refresh that would orphan a local edition refuses
 without changing the catalogue. The recorded source commit must be available locally;
