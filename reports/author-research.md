@@ -4,13 +4,13 @@ Counts describe registered catalogue references and curated plans, not complete 
 
 Attribution strings: **157 total**, **6 mapped to profiles**, **151 without a profile**. There are **5 curated profiles**, of which **5 are recorded deceased**; this view selects **5**. Unprofiled attributions have no life-status classification here.
 
-Catalogue source: [moritzbrantner/formal-logos at 190a6bd0c7a9db35851c73a0df8d4c09adb882ed](https://github.com/moritzbrantner/formal-logos/tree/190a6bd0c7a9db35851c73a0df8d4c09adb882ed).
+Catalogue source: [moritzbrantner/formal-logos at 8ee3364e3af978300896e4eef059a8fe59e8a151](https://github.com/moritzbrantner/formal-logos/tree/8ee3364e3af978300896e4eef059a8fe59e8a151).
 
 Profiles are ordered by registered passage count, then profile ID. Counts indicate existing corpus use, not philosophical importance or research completion.
 
 | Profile | Works | Witnesses | Passages | Retrieval candidates | Works without candidates |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Thomas Aquinas | 8 | 685 | 127 | 12 | 0 |
+| Thomas Aquinas | 8 | 687 | 129 | 12 | 0 |
 | Aristotle | 5 | 10 | 94 | 3 | 3 |
 | Immanuel Kant | 1 | 1 | 4 | 2 | 0 |
 | Gottfried Wilhelm Leibniz | 2 | 3 | 4 | 2 | 0 |
@@ -32,14 +32,14 @@ Life-status evidence:
 
 | Work and canonical source | Witnesses | Passages | Retrieval candidates |
 | --- | ---: | ---: | ---: |
-| [Compendium theologiae](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aquinas-compendium-theologiae.json) | 1 | 1 | 1 |
-| [De ente et essentia](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aquinas-de-ente-et-essentia.json) | 2 | 2 | 1 |
-| [Expositio libri Boetii De ebdomadibus](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aquinas-in-de-hebdomadibus.json) | 1 | 0 | 1 |
-| [In octo libros Physicorum Aristotelis expositio](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aquinas-in-physicorum.json) | 3 | 6 | 1 |
-| [Quaestiones disputatae de potentia](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aquinas-de-potentia.json) | 2 | 3 | 2 |
-| [Sententia libri Metaphysicae (In duodecim libros Metaphysicorum Aristotelis expositio)](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aquinas-in-metaphysicam.json) | 5 | 6 | 1 |
-| [Summa contra gentiles](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aquinas-summa-contra-gentiles.json) | 10 | 16 | 1 |
-| [Summa theologiae](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aquinas-summa-theologiae.json) | 661 | 93 | 4 |
+| [Compendium theologiae](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aquinas-compendium-theologiae.json) | 1 | 1 | 1 |
+| [De ente et essentia](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aquinas-de-ente-et-essentia.json) | 2 | 2 | 1 |
+| [Expositio libri Boetii De ebdomadibus](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aquinas-in-de-hebdomadibus.json) | 2 | 1 | 1 |
+| [In octo libros Physicorum Aristotelis expositio](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aquinas-in-physicorum.json) | 3 | 6 | 1 |
+| [Quaestiones disputatae de potentia](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aquinas-de-potentia.json) | 2 | 3 | 2 |
+| [Sententia libri Metaphysicae (In duodecim libros Metaphysicorum Aristotelis expositio)](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aquinas-in-metaphysicam.json) | 5 | 6 | 1 |
+| [Summa contra gentiles](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aquinas-summa-contra-gentiles.json) | 10 | 16 | 1 |
+| [Summa theologiae](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aquinas-summa-theologiae.json) | 662 | 94 | 4 |
 
 ### Bibliography inventories
 
@@ -306,11 +306,11 @@ Life-status evidence:
 
 | Work and canonical source | Witnesses | Passages | Retrieval candidates |
 | --- | ---: | ---: | ---: |
-| [Categories](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aristotle-categories.json) | 1 | 1 | 0 |
-| [Metaphysics](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aristotle-metaphysics.json) | 5 | 24 | 2 |
-| [Nicomachean Ethics](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aristotle-nicomachean-ethics.json) | 1 | 2 | 0 |
-| [Physics](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aristotle-physics.json) | 2 | 65 | 1 |
-| [Posterior Analytics](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/aristotle-posterior-analytics.json) | 1 | 2 | 0 |
+| [Categories](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aristotle-categories.json) | 1 | 1 | 0 |
+| [Metaphysics](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aristotle-metaphysics.json) | 5 | 24 | 2 |
+| [Nicomachean Ethics](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aristotle-nicomachean-ethics.json) | 1 | 2 | 0 |
+| [Physics](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aristotle-physics.json) | 2 | 65 | 1 |
+| [Posterior Analytics](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/aristotle-posterior-analytics.json) | 1 | 2 | 0 |
 
 ### Bibliography inventories
 
@@ -400,7 +400,7 @@ Life-status evidence:
 
 | Work and canonical source | Witnesses | Passages | Retrieval candidates |
 | --- | ---: | ---: | ---: |
-| [Critique of Pure Reason](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/kant-critique-pure-reason.json) | 1 | 4 | 2 |
+| [Critique of Pure Reason](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/kant-critique-pure-reason.json) | 1 | 4 | 2 |
 
 ### Bibliography inventories
 
@@ -475,8 +475,8 @@ Life-status evidence:
 
 | Work and canonical source | Witnesses | Passages | Retrieval candidates |
 | --- | ---: | ---: | ---: |
-| [A Collection of Papers, Which passed between the late Learned Mr. Leibniz, and Dr. Clarke, In the Years 1715 and 1716](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/leibniz-clarke-correspondence.json) | 2 | 2 | 1 |
-| [Monadology](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/leibniz-monadology.json) | 1 | 2 | 1 |
+| [A Collection of Papers, Which passed between the late Learned Mr. Leibniz, and Dr. Clarke, In the Years 1715 and 1716](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/leibniz-clarke-correspondence.json) | 2 | 2 | 1 |
+| [Monadology](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/leibniz-monadology.json) | 1 | 2 | 1 |
 
 ### Bibliography inventories
 
@@ -546,7 +546,7 @@ Life-status evidence:
 
 | Work and canonical source | Witnesses | Passages | Retrieval candidates |
 | --- | ---: | ---: | ---: |
-| [The Philosophy of Logical Atomism (1918), Lectures V–VI](https://github.com/moritzbrantner/formal-logos/blob/190a6bd0c7a9db35851c73a0df8d4c09adb882ed/corpus/sources/russell-logical-atomism.json) | 1 | 2 | 2 |
+| [The Philosophy of Logical Atomism (1918), Lectures V–VI](https://github.com/moritzbrantner/formal-logos/blob/8ee3364e3af978300896e4eef059a8fe59e8a151/corpus/sources/russell-logical-atomism.json) | 1 | 2 | 2 |
 
 ### Bibliography inventories
 
