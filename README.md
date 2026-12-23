@@ -220,7 +220,7 @@ remote fetch is performed. `--catalog` and `--store` override the applicable def
 Existing schema-v1 local catalogues remain readable and become v2 on a successful mutation,
 preserving their work/edition IDs and hashes.
 
-`inspect` and `prepare` emit `sha256` (original PDF), `text_sha256` (selected normalized page text), physical `pdf_pages`, short `incipit`, and character count. These match the `web_snapshot` PDF hashing/extraction convention in `truth-core` at commit `2524680bd2b5bcdbface48d60d14a79c3f41375d` (2026-11-14). `prepare` first re-verifies the local blob's hash and includes `local_object_verified: true` and `remote_witness_verified: false`. The `--url`/`source_url` is descriptive and **never fetched or verified**.
+`inspect` and `prepare` emit `sha256` (original PDF), `text_sha256` (selected normalized page text), physical `pdf_pages`, short `incipit`, and character count. These match the `web_snapshot` PDF hashing/extraction convention in `formal-logos` at commit `2524680bd2b5bcdbface48d60d14a79c3f41375d` (2026-11-14). `prepare` first re-verifies the local blob's hash and includes `local_object_verified: true` and `remote_witness_verified: false`. The `--url`/`source_url` is descriptive and **never fetched or verified**.
 
 **Preparation does not create an accepted Formal Logos witness.** For selected source
 research, follow Formal Logos's [source-evidence contract](https://github.com/moritzbrantner/formal-logos/blob/9eef0b04b958c1c5a618b8307ef43343495591bf/docs/source-evidence.md),
@@ -266,14 +266,14 @@ reported under `refused` and not registered: the 2009 mirror's `3645.htm` is a c
 `3170.htm` (`II-II q.170`) and is refused. Part and site indexes are listed separately.
 
 `prepare --selector` and `inspect --selector` mirror the `web_snapshot` HTML extraction of
-truth-core `scripts/source_evidence.py` at commit
+formal-logos `scripts/source_evidence.py` at commit
 `c7368b99086aff67fa4f59f2157260e10b87ac69` (2026-11-26; the extractor last changed in
 `b5327252fd66e0e7d6cd35c5dcdbed0c89e0b7c4`): the same tokenization as Python 3.14's
 `html.parser` with converted character references and skipped
 `script`/`style`/`noscript`/`template`/`title` content, the `element_id`, `heading` and
 `from`/`to` (`anchor` or `text`) selectors with implied end tags, one normalized line per
 HTML block, and `text_sha256` over that text. The output reports the bare hex digest;
-truth-core manifests write the same digest as `sha256:<hex>`. Selector errors (no match, or
+formal-logos manifests write the same digest as `sha256:<hex>`. Selector errors (no match, or
 several) fail as they do there. Like the PDF path, `prepare` re-verifies the local object and
 reports `remote_witness_verified: false`.
 

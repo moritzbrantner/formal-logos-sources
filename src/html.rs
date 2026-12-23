@@ -1,6 +1,6 @@
 //! HTML passage extraction matching Formal Logos `web_snapshot` passages.
 //!
-//! This mirrors `scripts/source_evidence.py` in truth-core at commit
+//! This mirrors `scripts/source_evidence.py` in formal-logos at commit
 //! `c7368b99086aff67fa4f59f2157260e10b87ac69`: its `HtmlTokens` subclass of Python
 //! 3.14's `html.parser.HTMLParser` (`convert_charrefs=True`), `normalize_space`,
 //! block-per-line rendering and the `element_id`, `heading` and `from`/`to`
@@ -909,7 +909,7 @@ pub enum Selector {
 }
 
 impl Selector {
-    /// Accepts exactly the shapes of truth-core's `validate_html_selector`.
+    /// Accepts exactly the shapes of formal-logos's `validate_html_selector`.
     pub fn from_json(value: &Value) -> Result<Self, String> {
         let object = value
             .as_object()
@@ -1021,7 +1021,7 @@ impl Selector {
     }
 }
 
-/// Decode, select and render one passage, as truth-core's `extract_web_text`.
+/// Decode, select and render one passage, as formal-logos's `extract_web_text`.
 pub fn extract(bytes: &[u8], encoding: &str, selector: &Selector) -> Result<String, String> {
     let page = decode(bytes, encoding)?;
     let text = render_text(selector.select(&parse(&page).tokens)?);
@@ -1034,7 +1034,7 @@ pub fn extract(bytes: &[u8], encoding: &str, selector: &Selector) -> Result<Stri
 /// Strict UTF-8 and ISO-8859-1 are supported; other page encodings fail instead of guessing.
 /// ISO-8859-1 maps each byte to the code point of the same value, as Python's `latin-1`
 /// codec does (not the WHATWG `windows-1252` reading), so it never fails. Corpus
-/// Thomisticum pages pinned by truth-core use it.
+/// Thomisticum pages pinned by formal-logos use it.
 pub fn decode(bytes: &[u8], encoding: &str) -> Result<String, String> {
     match encoding.to_ascii_lowercase().replace('_', "-").as_str() {
         "utf-8" | "utf8" => {
